@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: pipelinerun-vc
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: skills-network-learner
+  volumeMode: Filesystem
+  resources:
+    requests:
+      storage: 1Gi
